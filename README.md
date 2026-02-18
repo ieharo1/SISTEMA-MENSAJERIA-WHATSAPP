@@ -1,55 +1,42 @@
-# Whatsapp-troleo: Herramienta de Automatización de Mensajes de WhatsApp
+# 💬 WhatsApp Troleo
 
-Este repositorio contiene una herramienta de automatización diseñada para interactuar con WhatsApp, específicamente para enviar mensajes de forma automatizada, lo que se describe como "troleo". El proyecto incluye un script de Python y un archivo de texto con el contenido para estas interacciones.
+Herramienta de automatización de mensajes de WhatsApp desarrollada por **Isaac Esteban Haro Torres**.
 
-## Contenido del Repositorio
+---
 
-*   **`spammearwhats.py`**: El script principal de Python, encargado de la lógica de automatización para enviar mensajes a través de WhatsApp.
-*   **`Troleo Whats.txt`**: Un archivo de texto que probablemente contiene los mensajes predefinidos o las instrucciones para el contenido del "troleo" a ser enviado por el script.
+## 📝 Descripción
 
-## Propósito
+Script de Python para automatizar el envío de mensajes en WhatsApp.
 
-El objetivo de esta herramienta es:
+---
 
-*   Automatizar el envío de mensajes repetitivos o predefinidos en WhatsApp.
-*   Proporcionar una forma de interactuar automáticamente con contactos o grupos.
+## ✨ Características
 
-**Nota:** El uso de herramientas de automatización en plataformas como WhatsApp debe realizarse con responsabilidad y respetando las políticas de uso de la plataforma, así como la privacidad y el consentimiento de los destinatarios. El "troleo" puede ser visto como molesto o intrusivo si no se usa de forma consensuada.
+- Automatización de envío de mensajes
+- Integración con WhatsApp Web
+- Envío de mensajes predefinidos
 
-## Funcionamiento (Hipótesis)
+---
 
-El script de Python `spammearwhats.py` probablemente utiliza alguna biblioteca para interactuar con la interfaz web de WhatsApp (WhatsApp Web) o una API, para enviar los mensajes definidos en `Troleo Whats.txt`.
+## 🛠️ Stack Tecnológico
 
-## Uso
+- Python
+- Selenium
+- WhatsApp Web
 
-Para usar esta herramienta:
+---
 
-1.  **Clonar el repositorio:**
-    ```bash
-    git clone https://github.com/ieharo1/Whatsapp-troleo.git
-    cd Whatsapp-troleo
-    ```
-2.  **Instalar dependencias de Python:**
-    ```bash
-    pip install selenium  # o cualquier otra biblioteca que el script use (como pyautogui, etc.)
-    ```
-3.  **Configurar el archivo `Troleo Whats.txt`**: Edita este archivo con los mensajes que deseas enviar.
-4.  **Ejecutar el script:**
-    ```bash
-    python spammearwhats.py
-    ```
-    Es posible que necesites tener un navegador web abierto y haber iniciado sesión en WhatsApp Web.
+## 👨‍💻 Desarrollado por Isaac Esteban Haro Torres
 
-## Requisitos
+**Ingeniero en Sistemas · Full Stack · Automatización · Data**
 
-*   Python.
-*   Un navegador web (Chrome, Firefox, etc.) con el driver correspondiente (ChromeDriver, GeckoDriver, etc.) si usa Selenium.
-*   WhatsApp Web iniciado en el navegador.
+- 📧 Email: zackharo1@gmail.com
+- 📱 WhatsApp: 098805517
+- 💻 GitHub: https://github.com/ieharo1
+- 🌐 Portafolio: https://ieharo1.github.io/portafolio-isaac.haro/
 
-## 🧑‍💻 Autor
-
-Isaac Haro Ingeniero en Sistemas · Full Stack · Automatización · Data
+---
 
 ## 📄 Licencia
 
-MIT — contribuciones bienvenidas 🚀
+© 2026 Isaac Esteban Haro Torres - Todos los derechos reservados.
