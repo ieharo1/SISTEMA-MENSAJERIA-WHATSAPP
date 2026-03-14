@@ -1,3 +1,0 @@
-t.sendMsgRecord
-e.__x_quotedMsg.body="@Jack";
-e.__x_quotedStanzaID=e.__x_quotedStanzaID+"_";

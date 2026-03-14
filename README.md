@@ -1,34 +1,134 @@
-# 💬 WhatsApp Troleo
+# 💬 Sistema de Mensajeria WhatsApp
 
-Herramienta de automatización de mensajes de WhatsApp desarrollada por **Isaac Esteban Haro Torres**.
-
----
-
-## 📝 Descripción
-
-Script de Python para automatizar el envío de mensajes en WhatsApp.
+Sistema completo para gestionar contactos, conversaciones y mensajes de WhatsApp. Aplicacion desarrollada con Laravel 11 y Filament 3.
 
 ---
 
-## ✨ Características
+## ✅ Descripcion
 
-- Automatización de envío de mensajes
-- Integración con WhatsApp Web
-- Envío de mensajes predefinidos
+Plataforma de gestion de mensajes para automatizar y administrar conversaciones de WhatsApp.
+
+### ¿Que hace este proyecto?
+
+- **Gestion de Contactos**: Registro y administracion de contactos
+- **Conversaciones**: Seguimiento de conversaciones activas
+- **Mensajes**: Registro de mensajes entrantes y salientes
+- **Plantillas**: Plantillas de mensajes predefinidas
+- **Dashboard**: Resumen de conversaciones y mensajes
+- **Panel Admin**: Acceso con Filament 3
 
 ---
 
-## 🛠️ Stack Tecnológico
+## ✨ Caracteristicas Principales
 
-- Python
-- Selenium
-- WhatsApp Web
+| Caracteristica | Descripcion |
+|----------------|-------------|
+| **Contactos** | Gestion de contactos telefonicos |
+| **Conversaciones** | Seguimiento de conversaciones |
+| **Mensajes** | Registro de mensajes |
+| **Plantillas** | Mensajes predefinidos |
+| **Estados** | Seguimiento de estado (pendiente, enviado, entregado) |
+| **Panel Admin** | Acceso con Filament 3 |
+
+---
+
+## 🛠️ Stack Tecnologico
+
+- **Backend**: PHP 8.2, Laravel 11, Filament 3
+- **Frontend**: HTML5, Tailwind CSS (Filament)
+- **Base de datos**: MySQL/MariaDB
+- **Infraestructura**: Docker, Docker Compose, Nginx
+
+---
+
+## 📦 Instalacion y Uso
+
+### Requisitos
+
+- PHP 8.2+
+- Composer
+- MySQL/MariaDB
+- Docker
+
+### Instalacion desde cero
+
+```bash
+# Clonar el repositorio
+git clone <repositorio>
+
+# Instalar dependencias
+composer install
+
+# Copiar archivo de entorno
+cp .env.example .env
+
+# Generar clave de aplicacion
+php artisan key:generate
+
+# Ejecutar migraciones
+php artisan migrate
+
+# Poblar base de datos con datos de ejemplo
+php artisan db:seed
+
+# Iniciar servidor
+php artisan serve
+```
+
+### Usar Docker
+
+```bash
+# Construir y levantar contenedores
+docker compose up -d --build
+
+# Ver estado de los contenedores
+docker compose ps
+
+# Acceder al contenedor
+docker compose exec app bash
+
+# Ejecutar migraciones dentro del contenedor
+php artisan migrate
+
+# Poblar base de datos
+php artisan db:seed
+
+# Ver logs
+docker compose logs -f app
+```
+
+### Credenciales por defecto
+
+| Rol | Email | Contrasena |
+|-----|-------|------------|
+| Administrador | admin@messaging.com | password |
+
+---
+
+## 🗂️ Estructura del Proyecto
+
+```
+Whatsapp-troleo
+├── app/
+│   ├── Filament/           # Recursos de Filament
+│   │   ├── Resources/      # Recursos (CRUD)
+│   │   └── Providers/     # Proveedores de Panel
+│   └── Models/            # Modelos Eloquent
+├── database/
+│   ├── migrations/        # Migraciones
+│   ├── seeders/           # Seeders
+│   └── factories/         # Factories
+├── docker-compose.yml      # Docker Compose
+├── Dockerfile             # Configuracion Docker
+├── nginx.conf             # Configuracion Nginx
+└── README.md
+```
 
 ---
 
 ## 👨‍💻 Desarrollado por Isaac Esteban Haro Torres
 
-**Ingeniero en Sistemas · Full Stack · Automatización · Data**
+**Ingeniero en Sistemas · Full Stack · Automatizacion · Data**
 
 - 📧 Email: zackharo1@gmail.com
 - 📱 WhatsApp: 098805517
@@ -36,7 +136,5 @@ Script de Python para automatizar el envío de mensajes en WhatsApp.
 - 🌐 Portafolio: https://ieharo1.github.io/portafolio-isaac.haro/
 
 ---
-
-## 📄 Licencia
 
 © 2026 Isaac Esteban Haro Torres - Todos los derechos reservados.
